@@ -4,6 +4,7 @@ import { Product, ProductCategory } from './types';
 import { ProductCard } from './components/ProductCard';
 import { ProductDetail } from './components/ProductDetail';
 import { Icon } from './components/Icon';
+import { VideoSection } from './components/VideoSection';
 
 const App: React.FC = () => {
   const [activeProduct, setActiveProduct] = useState<Product | null>(null);
@@ -48,7 +49,7 @@ const App: React.FC = () => {
 
   // Main Catalog View
   const renderCatalog = () => (
-    <div className="animate-fade-in-up pb-20">
+    <div className="animate-fade-in-up">
       {/* Dynamic Header */}
       <header className="relative pt-12 pb-8 px-6 mb-6 overflow-hidden">
         {/* Background Glows */}
@@ -57,11 +58,6 @@ const App: React.FC = () => {
         <div className="relative max-w-7xl mx-auto text-center z-10">
 
           <div className="flex justify-center mb-6">
-            <img
-              src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp"
-              alt={COMPANY_NAME}
-              className="h-16 md:h-24 object-contain filter invert hue-rotate-180 drop-shadow-[0_0_15px_rgba(0,188,212,0.4)] hover:scale-105 transition-transform duration-500"
-            />
             <img
               src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp"
               alt={COMPANY_NAME}
@@ -118,8 +114,8 @@ const App: React.FC = () => {
             <button
               onClick={() => setSelectedCategory('ALL')}
               className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${selectedCategory === 'ALL'
-                  ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
-                  : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
+                ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
+                : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
                 }`}
             >
               Todos
@@ -129,8 +125,8 @@ const App: React.FC = () => {
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${selectedCategory === cat
-                    ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
-                    : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
+                  ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
+                  : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
                   }`}
               >
                 {cat}
@@ -161,6 +157,8 @@ const App: React.FC = () => {
             </button>
           </div>
         )}
+
+        <VideoSection />
       </main>
 
       {/* Reorganized Footer */}
