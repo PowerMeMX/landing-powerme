@@ -26,9 +26,9 @@ const App: React.FC = () => {
     // Filter by Search Term
     if (searchTerm.trim()) {
       const term = searchTerm.toLowerCase().trim();
-      result = result.filter(p => 
-        p.name.toLowerCase().includes(term) || 
-        p.tagline.toLowerCase().includes(term) || 
+      result = result.filter(p =>
+        p.name.toLowerCase().includes(term) ||
+        p.tagline.toLowerCase().includes(term) ||
         p.description.toLowerCase().includes(term) ||
         p.category.toLowerCase().includes(term)
       );
@@ -53,17 +53,22 @@ const App: React.FC = () => {
       <header className="relative pt-12 pb-8 px-6 mb-6 overflow-hidden">
         {/* Background Glows */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-cyan/10 rounded-full blur-[100px] pointer-events-none"></div>
-        
+
         <div className="relative max-w-7xl mx-auto text-center z-10">
-          
+
           <div className="flex justify-center mb-6">
-              <img 
-                src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp" 
-                alt={COMPANY_NAME}
-                className="h-16 md:h-24 object-contain filter invert hue-rotate-180 drop-shadow-[0_0_15px_rgba(0,188,212,0.4)] hover:scale-105 transition-transform duration-500"
-              />
+            <img
+              src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp"
+              alt={COMPANY_NAME}
+              className="h-16 md:h-24 object-contain filter invert hue-rotate-180 drop-shadow-[0_0_15px_rgba(0,188,212,0.4)] hover:scale-105 transition-transform duration-500"
+            />
+            <img
+              src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp"
+              alt={COMPANY_NAME}
+              className="h-16 md:h-24 object-contain filter invert hue-rotate-180 drop-shadow-[0_0_15px_rgba(0,188,212,0.4)] hover:scale-105 transition-transform duration-500"
+            />
           </div>
-          
+
           <p className="text-lg md:text-xl text-gray-400 font-light tracking-wide max-w-2xl mx-auto">
             {TAGLINE}
           </p>
@@ -71,14 +76,14 @@ const App: React.FC = () => {
       </header>
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Toolbar: Expandable Search + Categories */}
         <div className="flex flex-wrap items-center justify-center gap-3 mb-8 px-2">
-          
+
           {/* Search Toggle */}
           <div className={`relative flex items-center transition-all duration-300 ease-out ${isSearchOpen ? 'w-full max-w-[260px]' : 'w-10'}`}>
             {isSearchOpen ? (
-               <div className="relative w-full animate-fade-in-up" style={{animationDuration: '0.2s'}}>
+              <div className="relative w-full animate-fade-in-up" style={{ animationDuration: '0.2s' }}>
                 <input
                   autoFocus
                   type="text"
@@ -91,7 +96,7 @@ const App: React.FC = () => {
                   onClick={clearSearch}
                   className="absolute inset-y-0 right-0 pr-3 flex items-center text-brand-cyan hover:text-white transition-colors"
                 >
-                   <Icon name="x" className="w-4 h-4" />
+                  <Icon name="x" className="w-4 h-4" />
                 </button>
               </div>
             ) : (
@@ -112,11 +117,10 @@ const App: React.FC = () => {
           <div className="flex flex-wrap gap-2 justify-center">
             <button
               onClick={() => setSelectedCategory('ALL')}
-              className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${
-                selectedCategory === 'ALL'
+              className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${selectedCategory === 'ALL'
                   ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
                   : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
-              }`}
+                }`}
             >
               Todos
             </button>
@@ -124,11 +128,10 @@ const App: React.FC = () => {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${
-                  selectedCategory === cat
+                className={`px-5 py-2 rounded-full text-xs font-bold transition-all duration-300 border backdrop-blur-md ${selectedCategory === cat
                     ? 'bg-brand-cyan text-black border-brand-cyan shadow-[0_0_15px_rgba(0,188,212,0.3)]'
                     : 'bg-white/5 text-gray-400 border-white/10 hover:border-brand-cyan/30 hover:text-white'
-                }`}
+                  }`}
               >
                 {cat}
               </button>
@@ -139,10 +142,10 @@ const App: React.FC = () => {
         {/* Grid - Adjusted for compactness (2 cols mobile, 3 md, 4 lg) */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 pb-10">
           {filteredProducts.map((product) => (
-            <ProductCard 
-              key={product.id} 
-              product={product} 
-              onClick={setActiveProduct} 
+            <ProductCard
+              key={product.id}
+              product={product}
+              onClick={setActiveProduct}
             />
           ))}
         </div>
@@ -163,14 +166,14 @@ const App: React.FC = () => {
       {/* Reorganized Footer */}
       <footer className="mt-20 border-t border-white/10 bg-[#000000] py-16">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          
+
           {/* Row 1: Logo & Contact Info */}
           <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-10 mb-12">
-            
+
             {/* Left: Identity (Big Logo) */}
             <div className="flex flex-col items-center md:items-start gap-6 text-center md:text-left">
-              <img 
-                src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp" 
+              <img
+                src="https://ecoflow.powerme.mx/wp-content/uploads/2025/09/Logo_PowerMe_Negro.webp"
                 alt={COMPANY_NAME}
                 className="h-20 md:h-24 object-contain filter invert hue-rotate-180 drop-shadow-[0_0_15px_rgba(0,188,212,0.4)]"
               />
@@ -194,9 +197,9 @@ const App: React.FC = () => {
 
           {/* Row 2: Main Action (Button Below) */}
           <div className="flex justify-center mb-16">
-            <a 
-              href="https://ecoflow.powerme.mx" 
-              target="_blank" 
+            <a
+              href="https://ecoflow.powerme.mx"
+              target="_blank"
               rel="noopener noreferrer"
               className="bg-brand-cyan text-black font-bold text-lg py-4 px-16 rounded hover:bg-white transition-all duration-300 shadow-[0_0_30px_rgba(0,188,212,0.25)] hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] transform hover:-translate-y-1 w-full md:w-auto text-center"
             >
@@ -228,7 +231,7 @@ const App: React.FC = () => {
               </div>
 
               {/* Simple Text Up Button */}
-              <button 
+              <button
                 onClick={scrollToTop}
                 className="text-gray-500 hover:text-white flex items-center gap-1 text-xs font-medium transition-colors ml-4 pl-4 border-l border-white/10"
               >
@@ -245,9 +248,9 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen text-white font-sans selection:bg-brand-cyan selection:text-black overflow-x-hidden">
       {activeProduct ? (
-        <ProductDetail 
-          product={activeProduct} 
-          onBack={() => setActiveProduct(null)} 
+        <ProductDetail
+          product={activeProduct}
+          onBack={() => setActiveProduct(null)}
         />
       ) : (
         renderCatalog()
