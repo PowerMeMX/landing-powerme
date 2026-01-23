@@ -217,13 +217,13 @@ const App: React.FC = () => {
             <div className="flex items-center gap-6">
               {/* Socials - Simple Clean Icons */}
               <div className="flex gap-4">
-                <a href="#" className="text-gray-500 hover:text-brand-cyan transition-colors">
+                <a href="https://www.facebook.com/EcoFlowMxPowerMe" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-brand-cyan transition-colors">
                   <Icon name="facebook" className="w-5 h-5" />
                 </a>
-                <a href="#" className="text-gray-500 hover:text-brand-cyan transition-colors">
+                <a href="https://www.instagram.com/ecoflowmx_powerme/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-brand-cyan transition-colors">
                   <Icon name="instagram" className="w-5 h-5" />
                 </a>
-                <a href="#" className="text-gray-500 hover:text-brand-cyan transition-colors">
+                <a href="https://www.tiktok.com/@powermemx" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-brand-cyan transition-colors">
                   <Icon name="tiktok" className="w-5 h-5" />
                 </a>
               </div>

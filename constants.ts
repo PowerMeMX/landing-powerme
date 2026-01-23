@@ -15,7 +15,7 @@ export const PRODUCTS: Product[] = [
     imagePlaceholder: 'https://ecoflow.powerme.mx/wp-content/uploads/2025/09/DPU_03.webp',
     specs: [
       { label: 'Capacidad', value: '6 kWh - 90 kWh' },
-      { label: 'Potencia Salida', value: '6900 W (Exp. 21.6 kW)' },
+      { label: 'Potencia Salida', value: '7200 W (Exp. 21.6 kW)' },
       { label: 'Entrada Solar', value: '5.6 kW (Max 16.8 kW)' },
       { label: 'Química', value: 'LFP (LiFePO4)' },
       { label: 'Carga Rápida', value: '80% en 1 hora' },
@@ -42,7 +42,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Puertos', value: '13 salidas' },
       { label: 'Carga AC', value: '1500 W (56 min)' },
       { label: 'Carga Solar', value: '500 W (2.3 h)' },
-      { label: 'Carga Auto', value: '800 W (1.3 h)' },
+      { label: 'Carga Auto', value: '800 W (Alternador)' },
       { label: 'Peso', value: '~12.52 kg' }
     ],
     features: [
@@ -108,7 +108,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Salida AC', value: '600 W (Pico 1200 W)' },
       { label: 'UPS', value: '10 ms' },
       { label: 'Puertos', value: '8 salidas' },
-      { label: 'Carga AC', value: '360 W (1.5 h)' },
+      { label: 'Carga AC', value: '600 W' },
       { label: 'Carga Solar', value: '220 W (3.2 h)' },
       { label: 'Peso', value: '7.98 kg' }
     ],
@@ -130,7 +130,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Salida AC', value: '600 W (Pico 1200 W)' },
       { label: 'UPS', value: '10 ms' },
       { label: 'Puertos', value: '8 salidas' },
-      { label: 'Carga AC', value: '360 W (2.3 h)' },
+      { label: 'Carga AC', value: '600 W' },
       { label: 'Carga Solar', value: '220 W (4.5 h)' },
       { label: 'Peso', value: '10.8 kg' }
     ],
